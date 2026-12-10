@@ -1,0 +1,51 @@
+/* *******************  Home section  ************************************************ */
+/* start navbar home section  */
+.navbar-home h1{
+    color: #8f7415;
+    font-size: 48px;
+    text-decoration: none;
+}
+.navbar-home a{
+    text-decoration: none;
+}
+.navbar-home h4{
+    color: #fff;
+    
+}
+/* end navbar home section  */
+
+    /* <!-- start   item home section  --> */
+.item-home{
+    background-color: #3d598b;
+    width: 49%;
+    display: inline-block;
+
+}
+
+.item-home img{
+    width: 50%;
+    text-align: center;
+}
+    /* <!-- end   item home section  --> */
+
+/* *************** end Home section *****************************************************     */
+
+
+
+/* ************************ about section ********************************************************************* */
+
+.sec-about{
+    width: 49%;
+    display: inline-block;
+    /* text-align: center; */
+}
+
+.sec-about h2{
+    text-align: center;
+}
+
+.sec-about hr{
+    width: 70%;
+    height: 3px;
+    background-color: orange;
+}
